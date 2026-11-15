@@ -42,6 +42,7 @@
           <li><a href="#games" class="nav-link">Indie Games</a></li>
           <li><a href="#voxel-engine" class="nav-link">Voxel Engine</a></li>
           <li><a href="#batman-rag" class="nav-link">Batman RAG</a></li>
+          <li><a href="#bluetooth-app" class="nav-link">Bluetooth App</a></li>
           <li><a href="#software" class="nav-link">Software & Code</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <!-- <li><a href="#contact" class="nav-link">Contact</a></li> -->
@@ -92,6 +93,7 @@
               <!-- Quick Meta Highlights -->
               <div class="profile-badge-strip">
                 <span class="badge-tag">🎮 Godot Engine</span>
+                <span class="badge-tag">📶 Web Bluetooth</span>
                 <span class="badge-tag">🦇 Batman RAG AI</span>
                 <span class="badge-tag">🧊 3D Voxel Engine</span>
                 <span class="badge-tag">☁️ Azure & Docker</span>
@@ -156,7 +158,7 @@
                   <span class="stat-label">Published Games</span>
                 </div>
                 <div class="stat-box">
-                  <span class="stat-number">7+</span>
+                  <span class="stat-number">8+</span>
                   <span class="stat-label">GitHub Repos</span>
                 </div>
                 <div class="stat-box">
@@ -615,6 +617,110 @@
       </div>
     </section>
 
+    <!-- Bluetooth Device Finder Showcase Section -->
+    <section class="section" id="bluetooth-app">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">Featured Web Bluetooth &amp; IoT Project</span>
+          <h2 class="section-title">Bluetooth Device Finder &amp; Manager</h2>
+          <p class="section-description">
+            A cross-platform BLE scanner and GATT telemetry manager built with React Native, Expo, and TypeScript. Supports live physical device pairing, RSSI signal tracking, and GATT service discovery directly in Google Chrome.
+          </p>
+        </header>
+
+        <article class="voxel-showcase-card">
+          <!-- Left Column: Window Mockup with Screenshot / Thumbnail -->
+          <div class="voxel-media-col">
+            <div class="voxel-window-header" style="background: #18181b; border-bottom: 1px solid #27272a;">
+              <div class="voxel-window-dots">
+                <span class="voxel-window-dot dot-red"></span>
+                <span class="voxel-window-dot dot-yellow"></span>
+                <span class="voxel-window-dot dot-green"></span>
+              </div>
+              <span class="voxel-window-title" style="color: #facc15; font-weight: 600;">📶 Web Bluetooth — Chrome Live App</span>
+              <span class="voxel-fps-pill" style="color: #22c55e;">● Live Web App</span>
+            </div>
+            
+            <div class="voxel-img-container" style="background: #facc15;">
+              <img 
+                src="assets/bluetooth-app.svg" 
+                alt="Bluetooth Device Finder &amp; Manager application preview" 
+                class="voxel-screenshot"
+                loading="lazy"
+                id="bluetooth-app-img"
+              >
+            </div>
+
+            <div class="voxel-media-caption" style="background: #18181b; color: #a1a1aa; border-top: 1px solid #27272a;">
+              <span>● Real-Time Hardware Discovery</span>
+              <span>Web Bluetooth API + Expo</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Content, Description & Architecture Highlights -->
+          <div class="voxel-content-col">
+            <div class="voxel-badge-row">
+              <span class="voxel-badge" style="background: #fef08a; color: #854d0e; border-color: #fde047;">📶 Web Bluetooth API</span>
+              <span class="voxel-badge">📱 React Native</span>
+              <span class="voxel-badge">⚡ Expo Web</span>
+              <span class="voxel-badge voxel-badge-py" style="background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe;">📘 TypeScript</span>
+            </div>
+
+            <h3 class="voxel-title">Cross-Platform Bluetooth Manager</h3>
+
+            <div class="voxel-desc">
+              <p>
+                Built to bring native-grade hardware connectivity directly into modern desktop browsers and mobile devices. In Google Chrome and Microsoft Edge, the web application pairs with physical peripheral hardware (mice, headphones, fitness trackers, and BLE beacons) via the native <strong>Web Bluetooth API</strong>.
+              </p>
+              <p>
+                The interface features a vibrant yellow theme with real-time RSSI signal telemetry, GATT service enumeration, dynamic device filtering, and seamless Connect / Disconnect lifecycle controls.
+              </p>
+            </div>
+
+            <!-- Live Browser Connectivity Callout -->
+            <div class="batman-source-callout" style="border-left-color: #facc15; background: #fefce8;">
+              <div class="batman-source-icon">⚡</div>
+              <div class="batman-source-content">
+                <strong>Live Browser Connectivity:</strong>
+                <br>
+                Hosted securely on GitHub Pages with HTTPS. Chrome users can click <em>"Launch Live App"</em> to scan, pair, and inspect active Bluetooth peripherals without installing any native drivers or extensions.
+              </div>
+            </div>
+
+            <!-- Technical Highlights Grid -->
+            <div class="voxel-highlights-grid">
+              <div class="voxel-highlight-card">
+                <span class="voxel-highlight-label">Web API</span>
+                <span class="voxel-highlight-val">Navigator Bluetooth (Chrome)</span>
+              </div>
+              <div class="voxel-highlight-card">
+                <span class="voxel-highlight-label">Frontend Framework</span>
+                <span class="voxel-highlight-val">React Native &amp; Expo Web</span>
+              </div>
+              <div class="voxel-highlight-card">
+                <span class="voxel-highlight-label">Telemetry &amp; GATT</span>
+                <span class="voxel-highlight-val">RSSI Bars &amp; Service UUIDs</span>
+              </div>
+              <div class="voxel-highlight-card">
+                <span class="voxel-highlight-label">Deployment</span>
+                <span class="voxel-highlight-val">GitHub Pages (CI/CD Action)</span>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="voxel-actions">
+              <a href="https://crodriguez6.github.io/bluetoothconnectionapp/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="bluetooth-live-app-btn">
+                <span>Launch Live App</span> ↗
+              </a>
+              <a href="https://github.com/cRodriguez6/bluetoothconnectionapp" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="bluetooth-github-btn">
+                <span>GitHub Repository</span> ↗
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- Software Engineering & GitHub Repos Section -->
     <section class="section" id="software">
       <div class="container">
@@ -627,6 +733,35 @@
         </header>
 
         <div class="repos-grid">
+
+          <!-- Repo: bluetoothconnectionapp -->
+          <article class="repo-card" style="border-top: 3px solid #facc15;">
+            <div class="repo-card-top">
+              <span class="repo-folder-icon">📶</span>
+              <div class="repo-links-icons">
+                <a href="https://crodriguez6.github.io/bluetoothconnectionapp/" target="_blank" rel="noopener noreferrer" class="repo-icon-link" title="Launch Live Web App">🌐</a>
+                <a href="https://github.com/cRodriguez6/bluetoothconnectionapp" target="_blank" rel="noopener noreferrer" class="repo-icon-link" title="View Source on GitHub">↗</a>
+              </div>
+            </div>
+            <h3 class="repo-card-title">
+              <a href="https://crodriguez6.github.io/bluetoothconnectionapp/" target="_blank" rel="noopener noreferrer">
+                bluetoothconnectionapp
+              </a>
+            </h3>
+            <p class="repo-card-desc">
+              Cross-platform React Native and Expo web application with Chrome Web Bluetooth API integration. Pairs and inspects physical BLE peripherals, RSSI signal telemetry, and GATT services in real time.
+            </p>
+            <div class="repo-meta">
+              <span class="repo-lang">
+                <span class="lang-color-dot" style="background-color: #3178c6;"></span>
+                TypeScript / React Native
+              </span>
+              <div style="display: flex; gap: 8px; align-items: center;">
+                <a href="#bluetooth-app" style="font-size: 0.78rem; color: var(--accent-blue); text-decoration: none; font-weight: 600;">Showcase ↓</a>
+                <a href="https://crodriguez6.github.io/bluetoothconnectionapp/" target="_blank" rel="noopener noreferrer" style="font-size: 0.75rem; color: #854d0e; background: #fef08a; padding: 2px 7px; border-radius: 3px; text-decoration: none; font-weight: 700; border: 1px solid #fde047;">Live App ↗</a>
+              </div>
+            </div>
+          </article>
 
           <!-- Repo: Batman-Rag-Model -->
           <article class="repo-card">
@@ -1032,6 +1167,7 @@
         <a href="#hero" class="footer-link">Back to Top</a>
         <a href="#voxel-engine" class="footer-link">Voxel Engine</a>
         <a href="#batman-rag" class="footer-link">Batman RAG</a>
+        <a href="#bluetooth-app" class="footer-link">Bluetooth App</a>
         <a href="https://github.com/cRodriguez6" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub (cRodriguez6)</a>
         <a href="https://cjr1400.itch.io" target="_blank" rel="noopener noreferrer" class="footer-link">Itch.io (CJR1400)</a>
       </div>
